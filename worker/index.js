@@ -400,7 +400,7 @@ async function handleGenerate(request, env, headersOrigin) {
       method: "POST",
       headers: { "Authorization": "Bearer " + env.OPENAI_API_KEY, "Content-Type": "application/json" },
       body: JSON.stringify({
-        model: env.AI_MODEL || "gpt-6.2-astra",
+        model: env.AI_MODEL || "gpt-4.1-mini",
         store: false,
         max_output_tokens: 7000,
         instructions,
